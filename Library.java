@@ -15,8 +15,9 @@ public class Library {
         books.add(new Book("C Fundamentals", "Jane Doe", "12340"));
 
         // Adding some predefined members
-        members.add(new Member("M001", "Sweta"));
-        members.add(new Member("M002", "Nitish"));
+        members.add(new Member("M001", "Priyam Kumar"));
+        members.add(new Member("M002", "Rama"));
+         members.add(new Member("M003", "Lakshman"));
     }
 
     public void displayBooks() {
